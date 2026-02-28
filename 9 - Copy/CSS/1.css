@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgb(168, 255, 141), #60ffca, #ebd6ff);
+}
+
+.container {
+   
+    background-color: rgb(193, 252, 255);
+box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px; padding: 40px 30px;
+    /* border-radius: 0% 20% 0% 20%; */
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+     /* place-content: center; */
+    place-items: center;
+}
+
+.container h2 {
+    color: #212121;
+    margin-bottom: 30px;
+   
+}
+
+#n1 {
+    font-size: 64px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0px;
+    
+}
+#n2 {
+    font-size: 64px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0px;
+    
+}
+#n3 {
+    font-size: 64px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0px;
+    
+}
+#n4 {
+    font-size: 64px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0px;
+    
+}
+#n5 {
+    font-size: 64px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 0px;
+    
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #1e1e1e;
+    background: linear-gradient(135deg, #3e4476, #47ff4d);
+    transition: 0.3s;
+    border: red solid 3px;
+    font-weight: 700;
+
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+   color: #5d00ff;
+    background: linear-gradient(135deg, #dadcec, #1b701d);
+
+}
+.Box{
+    display: flex;
+    gap: 10px;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: #5c7cff;
+    border-radius: 50%;
+    place-content: center;
+    place-items: center;
+    margin-top: -30px;
+    border: red solid 3px;
+   
+}
